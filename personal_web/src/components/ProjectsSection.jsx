@@ -220,7 +220,7 @@ export const ProjectsSection = () => {
                     <button
                         type="button"
                         onClick={() => setIsExpanded((prev) => !prev)}
-                        className="mt-8 mx-auto block text-sm font-medium hover:underline transition-colors motion-safe:animate-bounce"
+                        className="mt-12 mx-auto block text-sm font-medium hover:underline transition-colors motion-safe:animate-bounce"
                         aria-expanded={isExpanded}
                         aria-label={isExpanded ? "Collapse projects" : "Expand projects"}
                     >
