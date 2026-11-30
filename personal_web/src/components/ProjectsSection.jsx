@@ -126,7 +126,7 @@ export const ProjectsSection = () => {
     const canToggle = projects.length > COLLAPSED_PROJECTS_COUNT;
 
     return (
-        <section id="projects" className="px-4 relative">
+        <section id="projects" className="px-4 pt-16 pb-24 relative">
             <div className="container mx-auto max-w-5xl">
                 <h2 className="text-3xl md:text-4xl font-light mb-12 text-center">
                     {" "}
